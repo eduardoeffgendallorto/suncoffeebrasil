@@ -1,0 +1,796 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>SunCoffeeBrasil</title>
+    
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,600;1,500&family=Poppins:wght@300;400;600&display=swap" rel="stylesheet">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+    
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/gsap.min.js"></script>
+
+    <script src="script.js"></script>
+
+</body>
+</html>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.1/font/bootstrap-icons.css">
+ 
+
+
+<link rel="stylesheet" href="style.css">
+    
+    
+</head>
+<body>
+<header class="hero-section position-relative d-flex flex-column">
+    
+   <nav class="navbar navbar-expand-lg navbar-dark px-3 px-md-5">
+        <div class="container-fluid">
+            <a class="navbar-brand d-flex align-items-center fw-bold" href="#inicio">
+                <img src="Design sem nome (17).svg" height="52" width="auto" alt="Logo" class="me-2 rounded-circle">
+              
+            </a>
+            
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            
+            <div class="collapse navbar-collapse justify-content-end" id="navbarNav">
+                <ul class="navbar-nav align-items-center gap-3">
+                    <li class="nav-item"><a class="nav-link text-white" href="#inicio">Início</a></li>
+                    <li class="nav-item"><a class="nav-link text-white" href="#sobre">Sobre</a></li>
+                    <li class="nav-item"><a class="nav-link text-white" href="#eventos">Serviços</a></li>
+                    <li class="nav-item"><a class="nav-link btn-contato text-dark fw-medium px-3 py-1 ms-2" href="#orcamento">Contatos</a></li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <div id="inicio" class="container text-center text-white d-flex flex-column justify-content-center flex-grow-1 align-items-center">
+        <h1 class="display-3 fw-bold mb-3">SunCoffeeBrasil</h1>
+        <p class="fs-4 text-warning mb-4">Eleva o nível do seu evento com cafés de grãos especiais</p>
+        <p class="fs-6 text-light mb-5 px-md-5 mx-md-5">
+            Experiência premium em café para eventos corporativos, casamentos e ocasiões <br class="d-none d-md-block">
+            especiais. Café de origem única, torrado artesanalmente e preparado por baristas <br class="d-none d-md-block">
+            experientes.
+        </p>
+       <div class="cta-premium-wrapper mt-4">
+  <div class="coffee-cta-wrapper">
+    <div class="coffee-ambient-glow"></div>
+
+    <a href="#orcamento" class="btn-artisan-coffee" id="btnCoffeeCta">
+        <span class="btn-texture"></span> 
+        
+        <span class="btn-content">
+            <span class="btn-text">Solicite um Orçamento</span>
+            
+            <svg class="coffee-icon" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M17 8h1a4 4 0 1 1 0 8h-1"/>
+                <path d="M3 8h14v9a4 4 0 0 1-4 4H7a4 4 0 0 1-4-4Z"/>
+                <line x1="6" y1="2" x2="6" y2="4"/>
+                <line x1="10" y1="2" x2="10" y2="4"/>
+                <line x1="14" y1="2" x2="14" y2="4"/>
+            </svg>
+        </span>
+        
+        <div class="amber-shine"></div>
+    </a>
+</div>
+    </div>
+
+</header>
+
+  <section id="sobre" class="container py-5 mt-5 overflow-hidden">
+    <div class="row align-items-center g-5">
+
+        <!-- Carrossel -->
+        <div class="col-lg-6 text-center sobre-img">
+
+            <div id="carrosselSobre"
+                class="carousel slide carousel-fade rounded-4 shadow-lg overflow-hidden"
+                data-bs-ride="carousel">
+
+                <div class="carousel-indicators">
+                    <button type="button" data-bs-target="#carrosselSobre" data-bs-slide-to="0"
+                        class="active"></button>
+
+                    <button type="button" data-bs-target="#carrosselSobre"
+                        data-bs-slide-to="1"></button>
+
+                    <button type="button" data-bs-target="#carrosselSobre"
+                        data-bs-slide-to="2"></button>
+                </div>
+
+                <div class="carousel-inner">
+
+                    <div class="carousel-item active" data-bs-interval="3000">
+                        <img src="Chocolate quente e flores ao fundo.png"
+                            class="d-block w-100 object-fit-cover"
+                            style="height: 500px;"
+                            alt="Fazendo café">
+                    </div>
+
+                    <div class="carousel-item" data-bs-interval="3000">
+                        <img src="Café irlandês com toque de creme.png"
+                            class="d-block w-100 object-fit-cover"
+                            style="height: 500px;"
+                            alt="Imagem 2">
+                    </div>
+
+                    <div class="carousel-item" data-bs-interval="3000">
+                        <img src="Café gelado ao pôr do sol.png"
+                            class="d-block w-100 object-fit-cover"
+                            style="height: 500px;"
+                            alt="Imagem 3">
+                    </div>
+
+                </div>
+
+                <button class="carousel-control-prev"
+                    type="button"
+                    data-bs-target="#carrosselSobre"
+                    data-bs-slide="prev">
+
+                    <span class="carousel-control-prev-icon"></span>
+                </button>
+
+                <button class="carousel-control-next"
+                    type="button"
+                    data-bs-target="#carrosselSobre"
+                    data-bs-slide="next">
+
+                    <span class="carousel-control-next-icon"></span>
+                </button>
+
+            </div>
+        </div>
+
+        <!-- Conteúdo -->
+        <div class="col-lg-6 sobre-content">
+
+            <h2 class="display-5 fw-bold mb-4 titulo-sobre">
+                Café Especial para <br> Momentos Especiais
+            </h2>
+
+            <p class="text-secondary mb-4 fs-5 texto-sobre">
+                A SunCoffeeBrasil é especializada em oferecer experiências únicas de café para eventos.
+                Trabalhamos com grãos cuidadosamente selecionados das melhores fazendas do Brasil,
+                torrados artesanalmente e preparados por baristas altamente qualificados.
+            </p>
+
+            <div class="mb-4 card-info">
+                <h4 class="fw-bold fs-5">Grãos Premiados</h4>
+
+                <p class="text-secondary">
+                    Cafés de origem única, com certificação de qualidade
+                    e notas sensoriais superiores a 85 pontos.
+                </p>
+            </div>
+
+            <div class="card-info">
+                <h4 class="fw-bold fs-5">Feito com Paixão</h4>
+
+                <p class="text-secondary">
+                    Cada xícara é preparada com dedicação e técnica,
+                    garantindo a melhor experiência para seus convidados.
+                </p>
+            </div>
+
+        </div>
+
+    </div>
+</section>
+
+   <section id="eventos" class="py-5 bg-creme position-relative overflow-hidden">
+    <div class="container py-4">
+        
+        <div class="row align-items-center mb-5 pb-4 g-5">
+            <div class="col-lg-6 gsap-fade-right">
+                <span class="badge bg-cafe-claro text-cafe-escuro text-uppercase fw-bold px-3 py-2 mb-3 rounded-pill">
+                    Serviço de Catering
+                </span>
+                <h2 class="display-4 fw-bold text-cafe-escuro mb-4">Levamos a experiência do café para o seu evento</h2>
+                <p class="fs-5 text-secondary mb-5">
+                    Oferecemos um serviço de cafeteria profissional completo para diferentes ocasiões. Com baristas especializados, cafés de origem selecionada e uma estrutura impecável, garantimos um toque de sofisticação e aconchego para os seus convidados.
+                </p>
+                
+                <div class="row g-4 mb-4">
+                    <div class="col-sm-4 text-center text-sm-start">
+                        <h3 class="fw-bold text-dourado mb-1">+20</h3>
+                        <p class="text-secondary small mb-0">Eventos realizados</p>
+                    </div>
+                    <div class="col-sm-4 text-center text-sm-start">
+                        <h3 class="fw-bold text-dourado mb-1">+2 mil</h3>
+                        <p class="text-secondary small mb-0">Cafés servidos</p>
+                    </div>
+                    <div class="col-sm-4 text-center text-sm-start">
+                        <h3 class="fw-bold text-dourado mb-1">100%</h3>
+                        <p class="text-secondary small mb-0">Cobertura estadual</p>
+                    </div>
+                </div>
+            </div>
+
+           <div class="col-lg-6 gsap-fade-left">
+    <div class="position-relative rounded-4 overflow-hidden shadow-lg">
+        <img src="Captura de tela 2026-05-10 191530.png" alt="Estrutura de cafeteria em evento" class="img-fluid w-100 object-fit-cover" style="height: 650px;">
+    </div>
+</div>
+
+        <div class="row g-4 mt-2">
+            
+            <div class="col-md-6 col-lg-4 gsap-card">
+                <div class="card evento-card h-100">
+                    <div class="img-wrapper">
+                        <img src="Design sem nome (40).png" class="card-img-top object-fit-cover" alt="Eventos Corporativos">
+                    </div>
+                    <div class="card-body p-4 d-flex flex-column">
+                        <h5 class="card-title fw-bold text-cafe-escuro">Eventos Corporativos</h5>
+                        <p class="card-text text-secondary mb-4">Coffee breaks premium que impressionam clientes e energizam sua equipe com elegância.</p>
+                   
+                    </div>
+                </div>
+            </div>
+
+            <div class="col-md-6 col-lg-4 gsap-card">
+                <div class="card evento-card h-100">
+                    <div class="img-wrapper">
+                        <img src="Design sem nome (41).png" class="card-img-top object-fit-cover" alt="Aniversários">
+                    </div>
+                    <div class="card-body p-4 d-flex flex-column">
+                        <h5 class="card-title fw-bold text-cafe-escuro">Aniversários</h5>
+                        <p class="card-text text-secondary mb-4">Um toque de sofisticação e conforto para celebrar momentos inesquecíveis ao lado de quem você ama.</p>
+                    
+                    </div>
+                </div>
+            </div>
+
+            <div class="col-md-6 col-lg-4 gsap-card">
+                <div class="card evento-card h-100">
+                    <div class="img-wrapper">
+                        <img src="Café gelado ao pôr do sol.png" class="card-img-top object-fit-cover" alt="Sunset">
+                    </div>
+                    <div class="card-body p-4 d-flex flex-column">
+                        <h5 class="card-title fw-bold text-cafe-escuro">Sunset</h5>
+                        <p class="card-text text-secondary mb-4">Experiência refrescante e aconchegante com drinks de café e extrações a frio para o fim de tarde.</p>
+                       
+                    </div>
+                </div>
+            </div>
+
+            <div class="col-md-6 col-lg-4 gsap-card">
+                <div class="card evento-card h-100">
+                    <div class="img-wrapper">
+                        <img src="https://images.unsplash.com/photo-1519225421980-715cb0215aed?ixlib=rb-4.0.3&auto=format&fit=crop&w=600&q=80" class="card-img-top object-fit-cover" alt="Casamentos">
+                    </div>
+                    <div class="card-body p-4 d-flex flex-column">
+                        <h5 class="card-title fw-bold text-cafe-escuro">Casamentos</h5>
+                        <p class="card-text text-secondary mb-4">Ilhas de café elegantes para fechar o seu grande dia com chave de ouro e encantar seus convidados.</p>
+                    
+                    </div>
+                </div>
+            </div>
+
+            <div class="col-md-6 col-lg-4 gsap-card">
+                <div class="card evento-card h-100">
+                    <div class="img-wrapper">
+                        <img src="https://images.unsplash.com/photo-1540575467063-178a50c2df87?ixlib=rb-4.0.3&auto=format&fit=crop&w=600&q=80" class="card-img-top object-fit-cover" alt="Feiras e Convenções">
+                    </div>
+                    <div class="card-body p-4 d-flex flex-column">
+                        <h5 class="card-title fw-bold text-cafe-escuro">Feiras e Convenções</h5>
+                        <p class="card-text text-secondary mb-4">Destaque seu estande e atraia visitantes com o aroma magnético de cafés especiais frescos.</p>
+                     
+                    </div>
+                </div>
+            </div>
+
+            <div class="col-md-6 col-lg-4 gsap-card">
+                <div class="card evento-card h-100">
+                    <div class="img-wrapper">
+                        <img src="https://images.unsplash.com/photo-1600093463592-8e36ae95ef56?ixlib=rb-4.0.3&auto=format&fit=crop&w=600&q=80" class="card-img-top object-fit-cover" alt="Eventos Privados">
+                    </div>
+                    <div class="card-body p-4 d-flex flex-column">
+                        <h5 class="card-title fw-bold text-cafe-escuro">Eventos Privados</h5>
+                        <p class="card-text text-secondary mb-4">Serviço exclusivo e intimista, com baristas totalmente dedicados à excelência da sua celebração.</p>
+             
+                    </div>
+                </div>
+            </div>
+
+        </div>
+
+      
+    </div>
+</section>
+
+
+
+<section id="sobre-fundadora" class="sobre-section">
+    <div class="decor-circle"></div>
+
+    <div class="container py-5 z-2">
+        <div class="row align-items-center gy-5">
+            
+            <div class="col-lg-6">
+                <div class="position-relative img-wrapper group-hover-effect">
+                    <div class="img-border-decor"></div>
+                    
+                    <div class="rounded-4 overflow-hidden shadow-lg position-relative">
+                        <img src="Captura de tela 2026-05-11 143901.png" 
+                             alt="Júlia Resende" 
+                             class="img-fluid w-100 main-photo">
+                        <div class="img-overlay"></div>
+                    </div>
+
+                    <div class="floating-badge shadow-xl">
+                        <span class="badge-tag">Qualidade Curada</span>
+                        <p class="badge-text">"Cada grão conta uma história."</p>
+                    </div>
+                </div>
+            </div>
+
+            <div class="col-lg-6 ps-lg-5">
+                <div class="content-box">
+                    <div class="mb-4">
+                        <span class="subtitle">A Alma da Marca</span>
+                        <div class="divider-line"></div>
+                    </div>
+
+                    <header class="mb-4">
+                        <h2 class="display-2 name-title">Júlia Resende</h2>
+                        <p class="role-text">Empresária e Fundadora</p>
+                    </header>
+
+                    <div class="description-text">
+                        <p>
+                            Apaixonada por criar experiências que despertam os sentidos, Júlia Resende fundou a <span class="fw-bold text-dark">SunCoffeeBrasil</span> com um propósito claro: elevar o ritual do café a um patamar de arte e conexão humana.
+                        </p>
+                        <p>
+                            Sua visão une a tradição dos melhores grãos brasileiros à sofisticação de eventos modernos. Para Júlia, cada xícara servida é uma oportunidade de criar uma memória afetiva.
+                        </p>
+                    </div>
+
+                    <div class="pt-4 mt-2 d-flex align-items-center gap-4">
+                        <p class="signature">Julia Resende</p>
+                        <div class="vr shadow-sm" style="height: 40px; background-color: #dee2e6;"></div>
+                        <img src="Design sem nome (17).svg" class="brand-stamp" alt="Selo SunCoffee">
+                    </div>
+                </div>
+            </div>
+
+        </div>
+    </div>
+</section>
+
+<section id="orcamento" class="py-5 position-relative orcamento-section overflow-hidden">
+    <div class="orcamento-bg"></div>
+
+    <div class="container py-5 position-relative z-1">
+        <div class="row align-items-center g-5">
+            
+            <div class="col-lg-5 text-white gsap-contato-texto">
+                <span class="badge bg-dourado text-dark text-uppercase fw-bold px-3 py-2 mb-3 rounded-pill">
+                    Personalize sua experiência
+                </span>
+                <h2 class="display-4 fw-bold mb-4">Conte pra gente sobre o seu evento</h2>
+                <p class="fs-5 text-light opacity-75 mb-4">
+                    Nossa equipe cuida de cada detalhe para que a experiência com cafés especiais seja inesquecível. Preencha os dados e receba um orçamento sob medida diretamente no seu WhatsApp.
+                </p>
+                <div class="d-flex align-items-center gap-3 mt-4">
+                    <div class="bg-white rounded-circle d-flex align-items-center justify-content-center text-success" style="width: 50px; height: 50px;">
+                        <i class="bi bi-whatsapp fs-3"></i>
+                    </div>
+                    <div>
+                        <p class="mb-0 fw-bold fs-5">Atendimento Rápido</p>
+                        <p class="mb-0 text-light opacity-75 small">Retornamos em até 24h úteis</p>
+                    </div>
+                </div>
+            </div>
+
+            <div class="col-lg-7 gsap-contato-form">
+                <div class="card glass-card border-0 rounded-4 p-4 p-md-5 shadow-lg">
+                    <form id="formWhatsapp">
+                        <div class="row g-4">
+                            
+                            <div class="col-md-6">
+                                <label class="form-label text-cafe-escuro fw-semibold small">Nome Completo</label>
+                                <div class="input-group input-premium">
+                                    <span class="input-group-text border-0 bg-transparent text-secondary"><i class="bi bi-person"></i></span>
+                                    <input type="text" class="form-control border-0 bg-transparent" id="wppNome" placeholder="Seu nome" required>
+                                </div>
+                            </div>
+
+                            <div class="col-md-6">
+                                <label class="form-label text-cafe-escuro fw-semibold small">Empresa <span class="text-muted fw-normal">(Opcional)</span></label>
+                                <div class="input-group input-premium">
+                                    <span class="input-group-text border-0 bg-transparent text-secondary"><i class="bi bi-building"></i></span>
+                                    <input type="text" class="form-control border-0 bg-transparent" id="wppEmpresa" placeholder="Sua empresa">
+                                </div>
+                            </div>
+
+                            <div class="col-md-4">
+                                <label class="form-label text-cafe-escuro fw-semibold small">Tipo de Evento</label>
+                                <div class="input-group input-premium">
+                                    <span class="input-group-text border-0 bg-transparent text-secondary"><i class="bi bi-calendar-star"></i></span>
+                                    <select class="form-select border-0 bg-transparent" id="wppTipo" required>
+                                        <option value="" selected disabled>Selecione...</option>
+                                        <option value="Corporativo">Corporativo</option>
+                                        <option value="Casamento">Casamento</option>
+                                        <option value="Aniversário">Aniversário</option>
+                                        <option value="Feira/Convenção">Feira/Convenção</option>
+                                        <option value="Sunset">Sunset</option>
+                                        <option value="Outro">Outro</option>
+                                    </select>
+                                </div>
+                            </div>
+
+                            <div class="col-md-4">
+                                <label class="form-label text-cafe-escuro fw-semibold small">Nº Convidados</label>
+                                <div class="input-group input-premium">
+                                    <span class="input-group-text border-0 bg-transparent text-secondary"><i class="bi bi-people"></i></span>
+                                    <input type="number" class="form-control border-0 bg-transparent" id="wppConvidados" placeholder="Ex: 80" required>
+                                </div>
+                            </div>
+
+                            <div class="col-md-4">
+                                <label class="form-label text-cafe-escuro fw-semibold small">Data Prevista</label>
+                                <div class="input-group input-premium">
+                                    <span class="input-group-text border-0 bg-transparent text-secondary"><i class="bi bi-calendar-event"></i></span>
+                                    <input type="date" class="form-control border-0 bg-transparent" id="wppData" required>
+                                </div>
+                            </div>
+
+                            <div class="col-12">
+                                <label class="form-label text-cafe-escuro fw-semibold small">O que você imagina para o evento?</label>
+                                <div class="input-group input-premium">
+                                    <span class="input-group-text border-0 bg-transparent text-secondary align-items-start pt-3"><i class="bi bi-chat-heart"></i></span>
+                                    <textarea class="form-control border-0 bg-transparent" id="wppInteresse" rows="3" placeholder="Ex: Gostaria de drinks com café, uma estação premium de cappuccino, barista ao vivo..." required></textarea>
+                                </div>
+                            </div>
+
+                            <div class="col-12 mt-4 pt-2">
+                                <button type="button" onclick="enviarWhatsapp()" class="btn btn-cta-wpp w-100 rounded-pill py-3 fw-bold fs-5 shadow-lg d-flex justify-content-center align-items-center gap-2">
+                                    <i class="bi bi-whatsapp"></i> Solicitar orçamento no WhatsApp
+                                </button>
+                            </div>
+
+                        </div>
+                    </form>
+                </div>
+            </div>
+
+        </div>
+    </div>
+</section>
+
+<footer class="footer-minimalist py-5">
+    <div class="container">
+        <div class="row align-items-center">
+            <div class="col-md-4 text-center text-md-start mb-4 mb-md-0">
+                <a href="#" class="footer-brand">SunCoffeeBrasil</a>
+            </div>
+
+            <div class="col-md-4 text-center mb-4 mb-md-0">
+                <ul class="list-inline mb-0">
+                    <li class="list-inline-item mx-3">
+                        <a href="#inicio" class="footer-link">Início</a>
+                    </li>
+                    <li class="list-inline-item mx-3">
+                        <a href="#sobre-fundadora" class="footer-link">Sobre</a>
+                    </li>
+                    <li class="list-inline-item mx-3">
+                        <a href="#eventos" class="footer-link">Serviços</a>
+                    </li>
+                </ul>
+            </div>
+
+            <div class="col-md-4 text-center text-md-end">
+          <a href="https://www.instagram.com/suncoffeebrasil/" 
+   target="_blank" 
+   rel="noopener noreferrer" 
+   class="social-icon me-3">
+   <i class="bi bi-instagram"></i>
+</a>
+             
+            </div>
+        </div>
+
+        <hr class="my-4 opacity-10">
+
+        <div class="row">
+            <div class="col-12 text-center">
+                <p class="copyright-text mb-0">
+                    &copy; 2026 SunCoffeeBrasil. Todos os direitos reservados.
+                </p>
+            </div>
+        </div>
+    </div>
+</footer>
+
+<script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/gsap.min.js"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/ScrollTrigger.min.js"></script>
+
+<style>
+    @keyframes bounce-slow {
+        0%, 100% { transform: translateY(0); }
+        50% { transform: translateY(-10px); }
+    }
+    .animate-bounce-slow {
+        animation: bounce-slow 4s ease-in-out infinite;
+    }
+    #sobre img {
+        transition: transform 0.6s ease;
+    }
+
+    #sobre img:hover {
+        transform: scale(1.03);
+    }
+
+    .card-info {
+        padding: 18px;
+        border-radius: 18px;
+        transition: all .3s ease;
+    }
+
+    .card-info:hover {
+        background: rgba(111, 78, 55, 0.05);
+        transform: translateX(8px);
+    }
+
+.font-serif-premium { font-family: 'Cormorant Garamond', serif; }
+    .font-sans-premium { font-family: 'Poppins', sans-serif; }
+    .bg-sun-cream { background-color: #FDFBF7; }
+    .text-coffee-dark { color: #2C1810; }
+    .text-coffee-light { color: #5C4D46; }
+    .accent-gold { color: #C5A27D; }
+    .border-gold { border-color: #C5A27D; }
+    
+@keyframes fade-in-up {
+        from { opacity: 0; transform: translateY(20px); }
+        to { opacity: 1; transform: translateY(0); }
+    }
+    .animate-fade-in-up {
+        animation: fade-in-up 1s ease-out forwards;
+    }
+
+</style>
+
+<script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/gsap.min.js"></script>
+
+<script>
+    
+ gsap.registerPlugin(ScrollTrigger);
+
+window.addEventListener("load", () => {
+
+    // Define estado inicial manualmente
+    gsap.set(".sobre-img", {
+        opacity: 1,
+        x: 0
+    });
+
+    gsap.set(".titulo-sobre, .texto-sobre, .card-info", {
+        opacity: 1,
+        y: 0
+    });
+
+    // Atualiza cálculo do scroll
+    ScrollTrigger.refresh();
+
+    // IMAGEM
+    gsap.fromTo(".sobre-img",
+        {
+            opacity: 0,
+            x: -60
+        },
+        {
+            opacity: 1,
+            x: 0,
+            duration: 0.8,
+            ease: "power2.out",
+            scrollTrigger: {
+                trigger: "#sobre",
+                start: "top 80%",
+                once: true
+            }
+        }
+    );
+
+    // TÍTULO
+    gsap.fromTo(".titulo-sobre",
+        {
+            opacity: 0,
+            y: 30
+        },
+        {
+            opacity: 1,
+            y: 0,
+            duration: 0.6,
+            delay: 0.1,
+            ease: "power2.out",
+            scrollTrigger: {
+                trigger: "#sobre",
+                start: "top 80%",
+                once: true
+            }
+        }
+    );
+
+    // TEXTO
+    gsap.fromTo(".texto-sobre",
+        {
+            opacity: 0,
+            y: 20
+        },
+        {
+            opacity: 1,
+            y: 0,
+            duration: 0.6,
+            delay: 0.2,
+            ease: "power2.out",
+            scrollTrigger: {
+                trigger: "#sobre",
+                start: "top 80%",
+                once: true
+            }
+        }
+    );
+
+    // CARDS
+    gsap.fromTo(".card-info",
+        {
+            opacity: 0,
+            y: 20
+        },
+        {
+            opacity: 1,
+            y: 0,
+            stagger: 0.15,
+            duration: 0.5,
+            delay: 0.3,
+            ease: "power2.out",
+            scrollTrigger: {
+                trigger: "#sobre",
+                start: "top 80%",
+                once: true
+            }
+        }
+    );
+
+});
+
+    // Inicialização das animações com ScrollTrigger
+    gsap.registerPlugin(ScrollTrigger);
+
+    // Animação do texto da esquerda
+    gsap.from(".gsap-fade-right", {
+        scrollTrigger: {
+            trigger: "#eventos",
+            start: "top 80%", // Começa quando a seção chega a 80% da tela
+        },
+        x: -50,
+        opacity: 0,
+        duration: 1,
+        ease: "power3.out"
+    });
+
+    // Animação da imagem principal da direita
+    gsap.from(".gsap-fade-left", {
+        scrollTrigger: {
+            trigger: "#eventos",
+            start: "top 80%",
+        },
+        x: 50,
+        opacity: 0,
+        duration: 1,
+        ease: "power3.out",
+        delay: 0.2
+    });
+
+    // Animação dos Cards (Fade-up com efeito em cascata/stagger)
+    gsap.from(".gsap-card", {
+        scrollTrigger: {
+            trigger: ".gsap-card",
+            start: "top 85%",
+        },
+        y: 40,
+        opacity: 0,
+        duration: 0.8,
+        stagger: 0.15, // Atraso entre o surgimento de cada card
+        ease: "power2.out"
+    });
+
+    // Animação do Botão CTA final
+    gsap.from(".gsap-fade-up", {
+        scrollTrigger: {
+            trigger: ".gsap-fade-up",
+            start: "top 95%",
+        },
+        y: 30,
+        opacity: 0,
+        duration: 0.8,
+        ease: "power2.out"
+    });
+
+    // Função para capturar os dados e enviar para o WhatsApp
+    function enviarWhatsapp() {
+        // 1. Pegar os valores dos campos
+        const nome = document.getElementById('wppNome').value.trim();
+        const empresa = document.getElementById('wppEmpresa').value.trim();
+        const tipo = document.getElementById('wppTipo').value;
+        const convidados = document.getElementById('wppConvidados').value.trim();
+        const dataInput = document.getElementById('wppData').value;
+        const interesse = document.getElementById('wppInteresse').value.trim();
+
+        // 2. Validação simples (garantir que os campos obrigatórios estejam preenchidos)
+        if(!nome || !tipo || !convidados || !interesse) {
+            alert("Por favor, preencha os campos obrigatórios (Nome, Tipo, Convidados e O que você imagina) para solicitarmos seu orçamento de forma precisa.");
+            return;
+        }
+
+        // Formatar a data (de AAAA-MM-DD para DD/MM/AAAA)
+        let dataFormatada = "uma data a definir";
+        if (dataInput) {
+            const [ano, mes, dia] = dataInput.split('-');
+            dataFormatada = `${dia}/${mes}/${ano}`;
+        }
+
+        // 3. Montar a mensagem de forma profissional
+        let mensagem = `Olá! Meu nome é *${nome}*.\n`;
+        
+        if (empresa) {
+            mensagem += `Represento a empresa *${empresa}*.\n`;
+        }
+
+        mensagem += `\nTenho interesse em contratar a cafeteria da SunCoffeeBrasil para um evento do tipo *${tipo}* com aproximadamente *${convidados} convidados*, previsto para o dia *${dataFormatada}*.\n\n`;
+        mensagem += `*Tenho interesse em:* ${interesse}\n\n`;
+        mensagem += `Gostaria de solicitar um orçamento, por favor.`;
+
+        // 4. Codificar a mensagem para URL
+        const textoCodificado = encodeURIComponent(mensagem);
+
+        // 5. SEU NÚMERO DO WHATSAPP (Coloque o número da empresa aqui, com DDI 55 e DDD)
+        // Exemplo: 55 + 27 (DDD do ES) + 999999999
+        const numeroEmpresa = "5527992332522"; 
+
+        // 6. Criar o link e abrir em nova aba
+        const linkWhatsapp = `https://wa.me/${numeroEmpresa}?text=${textoCodificado}`;
+        window.open(linkWhatsapp, '_blank');
+    }
+
+    // Animações GSAP da seção de Contato
+    document.addEventListener("DOMContentLoaded", (event) => {
+        // Verifica se o GSAP e ScrollTrigger estão carregados
+        if (typeof gsap !== "undefined") {
+            gsap.from(".gsap-contato-texto", {
+                scrollTrigger: {
+                    trigger: "#orcamento",
+                    start: "top 75%",
+                },
+                x: -50,
+                opacity: 0,
+                duration: 1,
+                ease: "power3.out"
+            });
+
+            gsap.from(".gsap-contato-form", {
+                scrollTrigger: {
+                    trigger: "#orcamento",
+                    start: "top 75%",
+                },
+                y: 50,
+                opacity: 0,
+                duration: 1,
+                ease: "power3.out",
+                delay: 0.3
+            });
+        }
+    });
+</script>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>

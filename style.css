@@ -1,0 +1,615 @@
+body {
+    font-family: "Poppins", sans-serif;
+    scroll-behavior: smooth;
+}
+#sobre {
+    overflow: hidden;
+}
+
+.sobre-img,
+.titulo-sobre,
+.texto-sobre,
+.card-info {
+    will-change: transform, opacity;
+}
+/* Background do Header Principal com a imagem 1.png */
+.hero-section {
+    background-image: linear-gradient(rgba(0, 0, 0, 0.6), rgba(0, 0, 0, 0.6)), url('1.png');
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    min-height: 100vh; /* Faz o header ocupar 100% da altura da tela */
+    padding-top: 90px;
+    padding-top: 100px !important; /* "Empurra" o conteúdo para baixo do menu fixo */
+    min-height: 100vh;
+}
+
+.navbar {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    z-index: 9999;
+    
+    /* Cor sólida agora vai funcionar sem o bg-transparent no HTML */
+    background-color: #1a110b !important; 
+    
+    /* Padding interno do menu */
+    padding: 0.8rem 5% !important;
+    transition: all 0.3s ease;
+    box-shadow: 0 4px 15px rgba(0,0,0,0.3); /* Sombra para dar profundidade */
+}
+.navbar-dark .navbar-nav .nav-link {
+    color: rgba(255, 255, 255, 0.9) !important;
+}
+
+/* Efeito nos Links da Navbar */
+.navbar-nav .nav-link {
+    transition: color 0.3s ease;
+}
+
+.navbar-nav .nav-link:hover {
+    color: #d88c00 !important;
+}
+
+/* Botão de Contato da Navbar */
+.btn-contato {
+    background-color: #d88c00;
+    border-radius: 5px;
+    transition: transform 0.2s ease, background-color 0.3s ease !important;
+}
+
+.btn-contato:hover {
+    transform: scale(1.05);
+    background-color: #fff !important;
+}
+
+/* Botão de Gradiente Principal (Solicite um Orçamento) */
+.btn-gradient {
+    background: linear-gradient(45deg, #ffcb88, #ff7300);
+    color: white;
+    border: none;
+    transition: transform 0.2s, box-shadow 0.2s;
+    width: 100%;
+    max-width: 400px; 
+}
+
+.btn-gradient:hover {
+    transform: translateY(-3px); 
+    box-shadow: 0 8px 25px rgba(255, 153, 0, 0.5) !important;
+    color: white;
+}
+/* Cor de Fundo Personalizada Laranja */
+.bg-custom-orange {
+    background-color: #ff5e00;
+}
+
+/* Utilitário para forçar imagens a se adaptarem no grid do Bootstrap */
+.object-fit-cover {
+    object-fit: cover;
+}
+/* 1. Deixa o efeito de "Fade" (sumir e aparecer) mais lento e suave */
+.carousel-fade .carousel-item {
+    transition: opacity 1.5s ease-in-out !important;
+}
+
+/* 2. Prepara a imagem para o efeito de Zoom */
+.carousel-item img {
+    transform: scale(1);
+    /* O tempo aqui (6s) deve ser maior que o tempo de troca do carrossel para ficar contínuo */
+    transition: transform 6s ease !important; 
+}
+
+/* 3. Aplica o Zoom (aumenta 8%) suavemente apenas na imagem que está ativa na tela */
+.carousel-item.active img {
+    transform: scale(1.08);
+}
+/* Efeito Hover nos Cards de Serviços */
+.card-servico {
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.card-servico:hover {
+    transform: translateY(-10px); /* Levanta o card em 10 pixels */
+    box-shadow: 0 15px 30px rgba(0, 0, 0, 0.1) !important; /* Aumenta a sombra */
+}
+
+/* Garante que a imagem dê um leve zoom ao passar o mouse no card */
+.card-servico img {
+    transition: transform 0.5s ease;
+}
+
+.card-servico:hover img {
+    transform: scale(1.05); /* Zoom sutil na imagem */
+}
+
+/* Paleta de Cores Premium */
+:root {
+    --cafe-escuro: #2b1d14; /* Marrom quase preto */
+    --cafe-medio: #5c3d2e;
+    --cafe-claro: #e6dace;
+    --creme: #fcfaf8; /* Fundo bege bem claro e elegante */
+    --dourado: #c5832b; /* Cor para links e números */
+    --dourado-hover: #a1681f;
+   --footer: #fdfbfd
+}
+
+/* Utilitários de Cor */
+.bg-creme { background-color: var(--creme); }
+.bg-cafe-claro { background-color: var(--cafe-claro); }
+.text-cafe-escuro { color: var(--cafe-escuro) !important; }
+.text-dourado { color: var(--dourado) !important; }
+
+/* Configurações dos Cards de Evento */
+.evento-card {
+    border: none;
+    border-radius: 16px;
+    background: #ffffff;
+    box-shadow: 0 4px 20px rgba(0, 0, 0, 0.03);
+    transition: transform 0.4s cubic-bezier(0.165, 0.84, 0.44, 1), box-shadow 0.4s ease;
+    overflow: hidden;
+}
+
+.evento-card:hover {
+    transform: translateY(-8px);
+    box-shadow: 0 20px 40px rgba(0, 0, 0, 0.08);
+}
+
+/* Wrapper da Imagem para o Zoom */
+.evento-card .img-wrapper {
+    overflow: hidden;
+    height: 220px;
+}
+
+.evento-card .img-wrapper img {
+    width: 100%;
+    height: 100%;
+    transition: transform 0.6s ease;
+}
+
+.evento-card:hover .img-wrapper img {
+    transform: scale(1.08); /* Zoom elegante na imagem */
+}
+
+/* Link Animado do Card */
+.btn-link-animado {
+    color: var(--dourado);
+    text-decoration: none;
+    font-weight: 600;
+    font-size: 0.95rem;
+    transition: color 0.3s ease;
+    display: inline-flex;
+    align-items: center;
+}
+
+.btn-link-animado .seta {
+    margin-left: 6px;
+    transition: transform 0.3s ease;
+}
+
+.btn-link-animado:hover {
+    color: var(--dourado-hover);
+}
+
+.evento-card:hover .btn-link-animado .seta {
+    transform: translateX(5px); /* Setinha anda para a direita no hover */
+}
+
+/* Botão CTA Principal */
+.btn-cta-premium {
+    background: linear-gradient(135deg, var(--dourado), var(--dourado-hover));
+    color: white !important;
+    border: none;
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.btn-cta-premium:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 10px 25px rgba(197, 131, 43, 0.4) !important;
+}
+/* Fundo da seção de Orçamento */
+.orcamento-section {
+    background-color: var(--cafe-escuro, #2b1d14); /* Fundo caso a imagem não carregue */
+}
+
+.orcamento-bg {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    /* Substitua por uma imagem premium de grãos ou xícara escura */
+    background-image: linear-gradient(rgba(43, 29, 20, 0.85), rgba(43, 29, 20, 0.95)), url('https://images.unsplash.com/photo-1497935586351-b67a49e012bf?ixlib=rb-4.0.3&auto=format&fit=crop&w=1920&q=80');
+    background-size: cover;
+    background-position: center;
+    z-index: 0;
+}
+
+.bg-dourado {
+    background-color: var(--dourado, #c5832b) !important;
+}
+
+/* Glassmorphism Card (Efeito Vidro Premium) */
+.glass-card {
+    background: rgba(255, 255, 255, 0.92);
+    backdrop-filter: blur(12px);
+    -webkit-backdrop-filter: blur(12px);
+    border: 1px solid rgba(255, 255, 255, 0.5) !important;
+}
+
+/* Inputs Personalizados */
+.input-premium {
+    background: #f8f5f2;
+    border-radius: 10px;
+    border: 1px solid transparent;
+    transition: all 0.3s ease;
+}
+
+.input-premium:focus-within {
+    background: #ffffff;
+    border: 1px solid var(--dourado, #c5832b);
+    box-shadow: 0 0 0 4px rgba(197, 131, 43, 0.15);
+}
+
+.input-premium .form-control, 
+.input-premium .form-select {
+    box-shadow: none !important;
+    padding: 0.75rem 0.75rem 0.75rem 0;
+    color: var(--cafe-escuro, #2b1d14);
+}
+
+.input-premium .form-control::placeholder {
+    color: #a0938b;
+}
+
+/* Botão WhatsApp CTA */
+.btn-cta-wpp {
+    background: #25D366; /* Verde Oficial do WhatsApp */
+    color: white !important;
+    border: none;
+    transition: transform 0.3s ease, box-shadow 0.3s ease, background 0.3s ease;
+}
+
+.btn-cta-wpp:hover {
+    background: #1ebc59;
+    transform: translateY(-3px);
+    box-shadow: 0 10px 25px rgba(37, 211, 102, 0.4) !important;
+}
+
+/* Configurações da Seção */
+.sobre-section {
+    position: relative;
+    padding: 100px 0;
+    background-color: #FDFBF7;
+    overflow: hidden;
+    font-family: 'Poppins', sans-serif;
+}
+
+.z-2 { z-index: 2; }
+
+/* Elementos Decorativos */
+.decor-circle {
+    position: absolute;
+    top: 0;
+    right: 0;
+    width: 400px;
+    height: 400px;
+    background-color: rgba(197, 162, 125, 0.1);
+    border-radius: 50%;
+    filter: blur(100px);
+    margin-right: -200px;
+    margin-top: -200px;
+    z-index: 1;
+}
+
+/* Estilização da Imagem */
+.img-wrapper { z-index: 10; }
+
+.img-border-decor {
+    position: absolute;
+    top: -25px;
+    left: -25px;
+    width: 100%;
+    height: 100%;
+    border: 1px solid rgba(197, 162, 125, 0.3);
+    border-radius: 1rem;
+    transition: transform 0.7s ease;
+    z-index: -1;
+}
+
+.img-wrapper:hover .img-border-decor {
+    transform: translate(-10px, -10px);
+}
+
+.main-photo {
+    filter: grayscale(20%);
+    transition: all 0.7s ease;
+    object-fit: cover;
+}
+
+.img-wrapper:hover .main-photo {
+    filter: grayscale(0%);
+}
+
+.img-overlay {
+    position: absolute;
+    inset: 0;
+    background: linear-gradient(to top, rgba(26, 17, 11, 0.4), transparent);
+}
+
+/* Card Flutuante */
+.floating-badge {
+    position: absolute;
+    bottom: -30px;
+    right: -15px;
+    background: rgba(255, 255, 255, 0.9);
+    backdrop-filter: blur(10px);
+    padding: 1.5rem;
+    border-radius: 12px;
+    border: 1px solid rgba(255, 255, 255, 0.2);
+    box-shadow: 0 10px 30px rgba(0,0,0,0.1);
+}
+
+.badge-tag {
+    display: block;
+    font-size: 10px;
+    text-transform: uppercase;
+    letter-spacing: 0.2em;
+    color: #C5A27D;
+    font-weight: 700;
+    margin-bottom: 5px;
+}
+
+.badge-text {
+    color: #1A110B;
+    font-weight: 500;
+    font-size: 0.875rem;
+    font-style: italic;
+    margin: 0;
+}
+
+/* Tipografia */
+.subtitle {
+    font-size: 0.75rem;
+    text-transform: uppercase;
+    letter-spacing: 0.4em;
+    color: #C5A27D;
+    font-weight: 600;
+    display: block;
+}
+
+.divider-line {
+    height: 1px;
+    width: 60px;
+    background-color: #C5A27D;
+    margin-top: 15px;
+}
+
+.name-title {
+    font-family: 'Cormorant Garamond', serif;
+    color: #1A110B;
+    font-weight: 600;
+    line-height: 1;
+}
+
+.role-text {
+    color: #C5A27D;
+    font-size: 1.125rem;
+    letter-spacing: 0.05em;
+}
+
+.description-text {
+    color: #4A3F35;
+    font-size: 1.1rem;
+    font-weight: 300;
+    line-height: 1.8;
+}
+
+.signature {
+    font-family: 'Cormorant Garamond', serif;
+    font-style: italic;
+    font-size: 1.8rem;
+    color: rgba(26, 17, 11, 0.7);
+    margin: 0;
+}
+
+.brand-stamp {
+    height: 32px;
+    opacity: 0.3;
+    filter: grayscale(100%);
+}
+.footer-minimalist {
+    /* Um marrom profundo e rico */
+    background-color: #1A110B; 
+    border-top: 1px solid rgba(197, 162, 125, 0.1);
+    font-family: 'Poppins', sans-serif;
+    padding: 80px 0 40px; /* Mais respiro vertical */
+}
+
+.footer-brand {
+    font-family: 'Cormorant Garamond', serif;
+    font-size: 1.6rem;
+    font-weight: 600;
+    /* Destaque em tom bronze suave */
+    color: #FDFBF7; 
+    text-decoration: none;
+    letter-spacing: 2px;
+    transition: opacity 0.3s ease;
+}
+
+.footer-brand:hover {
+    color: #C5A27D;
+}
+
+.footer-link {
+    /* Texto em off-white para não cansar a vista */
+    color: #FDFBF7; 
+    text-decoration: none;
+    font-size: 0.85rem;
+    font-weight: 300;
+    text-transform: uppercase;
+    letter-spacing: 0.1em;
+    transition: all 0.3s ease;
+}
+
+.footer-link:hover {
+    color: #C5A27D;
+    padding-left: 5px; /* Efeito sutil ao passar o mouse */
+}
+
+.social-icon {
+    color: #C5A27D; /* Ícones em bronze */
+    font-size: 1.3rem;
+    transition: all 0.3s ease;
+    display: inline-block;
+}
+
+.social-icon:hover {
+    color: #FDFBF7;
+    transform: translateY(-5px);
+}
+
+.copyright-text {
+    font-size: 0.75rem;
+    /* Cinza quente para o copyright sumir um pouco */
+    color: rgba(253, 251, 247, 0.4); 
+    letter-spacing: 0.1em;
+    text-transform: uppercase;
+}
+
+/* Linha divisória mais discreta */
+hr.opacity-10 {
+    border-color: rgba(197, 162, 125, 0.2);
+}
+/* --- BOTÃO CAFÉ ARTESANAL PREMIUM --- */
+
+.coffee-cta-wrapper {
+    position: relative;
+    display: inline-block;
+    margin-top: 2.5rem;
+}
+
+/* Aura aconchegante atrás do botão */
+.coffee-ambient-glow {
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    width: 100%;
+    height: 100%;
+    transform: translate(-50%, -50%);
+    /* Gradiente radial tom de caramelo muito suave */
+    background: radial-gradient(circle, rgba(197, 131, 76, 0.2) 0%, rgba(26, 13, 8, 0) 70%);
+    border-radius: 60px;
+    z-index: 1;
+    pointer-events: none;
+    transition: all 0.6s cubic-bezier(0.25, 0.46, 0.45, 0.94);
+}
+
+/* Estrutura principal do botão */
+.btn-artisan-coffee {
+    position: relative;
+    z-index: 2;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    padding: 16px 42px;
+    border-radius: 50px;
+    text-decoration: none;
+    overflow: hidden;
+
+    /* Fundo gradiente Espresso (Café escuro) */
+    background: linear-gradient(145deg, #3A2111, #1A0D08);
+    
+    /* Borda sutil de cobre/madeira envernizada */
+    border: 1px solid rgba(197, 131, 76, 0.35);
+
+    /* Sombras orgânicas e pesadas (não pretas, mas marrom muito escuro) */
+    box-shadow: 
+        0 12px 24px rgba(20, 10, 5, 0.7), 
+        inset 0 1px 2px rgba(255, 255, 255, 0.08), /* Luz sutil no topo */
+        inset 0 -4px 12px rgba(0, 0, 0, 0.5); /* Peso na base */
+
+    transition: transform 0.4s cubic-bezier(0.25, 0.46, 0.45, 0.94), 
+                box-shadow 0.4s ease, border-color 0.4s ease;
+}
+
+/* O segredo do aspecto orgânico: Uma textura sutil gerada via SVG */
+.btn-texture {
+    position: absolute;
+    top: 0; left: 0; right: 0; bottom: 0;
+    opacity: 0.12;
+    background-image: url('data:image/svg+xml;utf8,%3Csvg viewBox="0 0 200 200" xmlns="http://www.w3.org/2000/svg"%3E%3Cfilter id="noiseFilter"%3E%3CfeTurbulence type="fractalNoise" baseFrequency="0.8" numOctaves="3" stitchTiles="stitch"/%3E%3C/filter%3E%3Crect width="100%25" height="100%25" filter="url(%23noiseFilter)"/%3E%3C/svg%3E');
+    mix-blend-mode: overlay;
+    pointer-events: none;
+}
+
+/* Conteúdo interno */
+.btn-content {
+    position: relative;
+    z-index: 3;
+    display: flex;
+    align-items: center;
+    gap: 14px;
+}
+
+/* Tipografia mais refinada */
+.btn-text {
+    font-family: 'Poppins', sans-serif;
+    font-weight: 500; /* Removido o peso excessivo para ficar mais elegante */
+    font-size: 1.1rem;
+    letter-spacing: 1.2px; /* Mais espaçado, respira melhor */
+    color: #F9F4E8; /* Cor "Crema" em vez de branco puro */
+    text-shadow: 0 2px 4px rgba(0, 0, 0, 0.8);
+}
+
+/* O Ícone de Café */
+.coffee-icon {
+    color: #C5834C; /* Tom cobre */
+    transition: transform 0.4s ease, color 0.4s ease;
+    filter: drop-shadow(0 2px 2px rgba(0,0,0,0.5));
+}
+
+/* Efeito de luz passando (reflexo de cobre) */
+.amber-shine {
+    position: absolute;
+    top: 0;
+    left: -100%;
+    width: 60%;
+    height: 100%;
+    background: linear-gradient(90deg, transparent, rgba(197, 131, 76, 0.15), transparent);
+    transform: skewX(-20deg);
+    z-index: 2;
+    pointer-events: none;
+}
+
+/* --- INTERAÇÕES DE HOVER (Aquecimento) --- */
+
+/* 1. A aura ao redor aumenta suavemente */
+.coffee-cta-wrapper:hover .coffee-ambient-glow {
+    background: radial-gradient(circle, rgba(197, 131, 76, 0.35) 0%, rgba(26, 13, 8, 0) 70%);
+    transform: translate(-50%, -50%) scale(1.15);
+}
+
+/* 2. O botão aquece e "flutua" levemente */
+.btn-artisan-coffee:hover {
+    transform: translateY(-2px);
+    border-color: rgba(197, 131, 76, 0.8); /* Borda fica mais dourada */
+    box-shadow: 
+        0 16px 32px rgba(20, 10, 5, 0.9), 
+        inset 0 1px 2px rgba(255, 255, 255, 0.15),
+        inset 0 0 20px rgba(197, 131, 76, 0.15); /* Brilho quente vindo de dentro */
+}
+
+/* 3. O ícone ganha vida */
+.btn-artisan-coffee:hover .coffee-icon {
+    transform: rotate(6deg) scale(1.05);
+    color: #E2A771; /* Fica um cobre mais claro */
+}
+
+/* 4. Clique firme e sólido */
+.btn-artisan-coffee:active {
+    transform: translateY(1px);
+    box-shadow: 
+        0 4px 12px rgba(20, 10, 5, 0.8), 
+        inset 0 4px 10px rgba(0, 0, 0, 0.6);
+}
